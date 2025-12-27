@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>لینک ها</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+
+<body>
+<div class="page">
+
+
+
+  <header class="header-img">
+    <img src="images/header-full.png" alt="Abrah Gostar Tadbir Header">
+  </header>
+
+  <nav>
+    <ul class="main-menu">
+      <li><a href="index.html">صفحه اصلی</a></li>
+
+      <li class="has-submenu">
+        <a href="javascript:void(0)">درباره ما</a>
+        <ul class="submenu">
+          <li><a href="about-company.html">معرفی شرکت</a></li>
+          <li><a href="about-achievements.html">دستاورد ها</a></li>
+          <li><a href="about-orgchart.html">نمودار سازمانی</a></li>
+          <li><a href="about-board.html">اعضای هیئت مدیره</a></li>
+        </ul>
+      </li>
+
+      <li class="has-submenu">
+        <a href="javascript:void(0)">خدمات</a>
+        <ul class="submenu">
+          <li><a href="services-river.html">مهندسی رودخانه</a></li>
+          <li><a href="services-irrigation.html">شبکه های آبیاری و زهکشی</a></li>
+          <li><a href="services-dam.html">سد سازی</a></li>
+          <li><a href="services-treatment.html">تاسیسات آب و فاضلاب</a></li>
+        </ul>
+      </li>
+
+      <li><a href="projects.html">پروژه‌ها</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a href="news.html">اخبار</a></li>
+      <li><a class="active" href="links.html">لینک ها</a></li>
+      <li><a href="contact.html">تماس با ما</a></li>
+    </ul>
+  </nav>
+
+  <div class="breadcrumb-bar">
+    صفحات ثابت &nbsp; &gt; &nbsp; <span class="current">لینک ها</span>
+  </div>
+
+  <main class="content">
+    <div class="links-wrap">
+      <div class="links-inner">
+
+        <div class="links-top">
+          <div class="hint">روی لینک کلیک کنید تا در تب جدید باز شود.</div>
+          <input class="search" id="search" type="search" placeholder="جستجو..." />
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th class="col-name">عنوان</th>
+              <th class="col-url">آدرس</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+
+      </div>
+    </div>
+  </main>
+
+  <div class="footer-nav">
+    <ul>
+      <li><a href="index.html">صفحه اصلی</a></li>
+      <li><a href="javascript:void(0)">درباره ما</a></li>
+      <li><a href="javascript:void(0)">خدمات</a></li>
+      <li><a href="projects.html">پروژه‌ها</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a href="news.html">اخبار</a></li>
+      <li><a href="links.html">لینک ها</a></li>
+      <li><a href="contact.html">تماس با ما</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    طراحی وب‌سایت: <a href="#">LP</a>
+  </footer>
+
+</div>
+
+<script>
+  const LINKS = [
+    { name: "پرتال وزارت نیرو", url: "http://www.moe.gov.ir" },
+    { name: "معاونت برنامه ریزی و نظارت راهبردی رئیس جمهور", url: "http://www.spac.ir" },
+    { name: "شرکت مدیریت منابع آب ایران", url: "http://portal.wrm.ir/default.aspx" },
+    { name: "توسعه منابع آب و نیروی ایران", url: "http://www.iwpco.com" },
+    { name: "جامعه مهندسان مشاور ایران", url: "http://www.irsce.org/irsce/default.aspx" },
+    { name: "نظام فنی و اجرایی کشور", url: "http://tec.mporg.ir/Portal" },
+    { name: "شرکت آب و فاضلاب استان تهران", url: "http://www.tpww.co.ir/fa/home" },
+    { name: "شرکت مهندسی آب و فاضلاب کشور", url: "http://www.nww.co.ir" },
+    { name: "انجمن هیدرولیک ایران", url: "http://iha.ir/web/guest/home" },
+    { name: "کمیته ملی آبیاری و زهکشی", url: "http://www.irncid.org" },
+    { name: "ICOLD کمیسیون بین المللی سد های بزرگ", url: "http://www.worldwatercouncil.org/index.php?id=1511" }
+  ];
+
+  const rows = document.getElementById("rows");
+  const search = document.getElementById("search");
+
+  function escapeHtml(str){
+    return String(str)
+      .replaceAll("&","&amp;")
+      .replaceAll("<","&lt;")
+      .replaceAll(">","&gt;")
+      .replaceAll('"',"&quot;")
+      .replaceAll("'","&#039;");
+  }
+
+  function render(list){
+    rows.innerHTML = "";
+    list.forEach(item => {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td class="col-name">${escapeHtml(item.name)}</td>
+        <td class="col-url">
+          <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+            ${escapeHtml(item.url)}
+          </a>
+          <span class="ext">↗</span>
+        </td>
+      `;
+      rows.appendChild(tr);
+    });
+  }
+
+  function norm(s){
+    return String(s).toLowerCase().replace(/\s+/g," ").trim();
+  }
+
+  search.addEventListener("input", () => {
+    const q = norm(search.value);
+    if(!q){ render(LINKS); return; }
+    render(LINKS.filter(x => norm(x.name).includes(q) || norm(x.url).includes(q)));
+  });
+
+  render(LINKS);
+</script>
+</body>
+</html>

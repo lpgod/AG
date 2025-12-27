@@ -1,0 +1,171 @@
+<!-- =========================
+     3) news-detail.html (NEWS DETAIL)
+     ✅ Uses news-data.js
+     ✅ No "تعداد بازدید" and no ★
+     ✅ Add news by editing ONLY news-data.js
+========================= -->
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>خبر</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+
+<body>
+<div class="page">
+
+
+
+  <header class="header-img">
+    <img src="images/header-full.png" alt="Abrah Gostar Tadbir Header">
+  </header>
+
+  <nav>
+    <ul class="main-menu">
+      <li><a href="index.html">صفحه اصلی</a></li>
+
+      <li class="has-submenu">
+        <a href="javascript:void(0)">درباره ما</a>
+        <ul class="submenu">
+          <li><a href="about-company.html">معرفی شرکت</a></li>
+          <li><a href="about-achievements.html">دستاورد ها</a></li>
+          <li><a href="about-orgchart.html">نمودار سازمانی</a></li>
+          <li><a href="about-board.html">اعضای هیئت مدیره</a></li>
+        </ul>
+      </li>
+
+      <li class="has-submenu">
+        <a href="javascript:void(0)">خدمات</a>
+        <ul class="submenu">
+          <li><a href="services-river.html">مهندسی رودخانه</a></li>
+          <li><a href="services-irrigation.html">شبکه های آبیاری و زهکشی</a></li>
+          <li><a href="services-dam.html">سد سازی</a></li>
+          <li><a href="services-treatment.html">تاسیسات آب و فاضلاب</a></li>
+        </ul>
+      </li>
+
+      <li><a href="projects.html">پروژه‌ها</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a class="active" href="news.html">اخبار</a></li>
+      <li><a href="links.html">لینک ها</a></li>
+      <li><a href="contact.html">تماس با ما</a></li>
+    </ul>
+  </nav>
+
+  <div class="breadcrumb-bar">
+    <a href="news.html">اخبار</a> &nbsp; &gt; &nbsp;
+    <span class="current" id="crumbTitle">خبر</span>
+  </div>
+
+  <main class="content">
+    <div class="section-header"><span class="btn-title" id="pageTitle">خبر</span></div>
+
+    <section class="detail-wrap">
+      <aside class="meta">
+        <div class="meta-row">
+          <span>تاریخ:</span>
+          <strong id="date">—</strong>
+        </div>
+      </aside>
+
+      <article class="detail">
+        <div class="detail-title" id="title">—</div>
+        <div class="detail-text" id="text">—</div>
+
+        <div class="detail-media" id="mediaWrap" style="display:none;">
+          <img id="mediaImg" src="" alt="">
+        </div>
+      </article>
+    </section>
+
+    <div class="related-head"><span class="btn-related">اخبار مرتبط</span></div>
+    <section class="related-grid" id="relatedGrid"></section>
+  </main>
+
+  <div class="footer-nav">
+    <ul>
+      <li><a href="index.html">صفحه اصلی</a></li>
+      <li><a href="javascript:void(0)">درباره ما</a></li>
+      <li><a href="javascript:void(0)">خدمات</a></li>
+      <li><a href="projects.html">پروژه‌ها</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a href="news.html">اخبار</a></li>
+      <li><a href="links.html">لینک ها</a></li>
+      <li><a href="contact.html">تماس با ما</a></li>
+    </ul>
+  </div>
+
+  <footer>طراحی وب‌سایت: <a href="#">LP</a></footer>
+
+</div>
+
+<!-- ✅ single data file -->
+<script src="news-data.js"></script>
+
+<script>
+  const items = Array.isArray(window.NEWS_ITEMS) ? window.NEWS_ITEMS : [];
+
+  function escapeHtml(str){
+    return String(str)
+      .replaceAll("&", "&amp;").replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;").replaceAll('"', "&quot;")
+      .replaceAll("'", "&#039;");
+  }
+
+  function getId(){
+    const p = new URLSearchParams(location.search);
+    return p.get("id") || "";
+  }
+
+  const id = getId();
+  const item = items.find(x => x.id === id) || items[0];
+
+  document.title = (item?.title ? item.title + " - اخبار" : "خبر - اخبار");
+
+  // crumbs + title
+  document.getElementById("crumbTitle").textContent = item?.title || "خبر";
+  document.getElementById("pageTitle").textContent = item?.title || "خبر";
+
+  // content
+  document.getElementById("title").textContent = item?.title || "—";
+  document.getElementById("date").textContent = item?.date || "—";
+
+  const textEl = document.getElementById("text");
+  textEl.innerHTML = item?.html || escapeHtml(item?.snippet || "");
+
+  // image
+  const mediaWrap = document.getElementById("mediaWrap");
+  const mediaImg = document.getElementById("mediaImg");
+  if(item?.image){
+    mediaImg.src = item.image;
+    mediaImg.alt = item.title || "";
+    mediaWrap.style.display = "flex";
+  } else {
+    mediaWrap.style.display = "none";
+  }
+
+  // related (first 4 excluding current)
+  const relatedGrid = document.getElementById("relatedGrid");
+  const related = items.filter(x => x.id !== item?.id).slice(0, 4);
+
+  relatedGrid.innerHTML = "";
+  related.forEach(r => {
+    const a = document.createElement("a");
+    a.className = "news-card";
+    a.href = `news-detail.html?id=${encodeURIComponent(r.id)}`;
+    a.innerHTML = `
+      <div class="news-body">
+        <div class="news-title">${escapeHtml(r.title)}</div>
+        <div class="news-snippet">${escapeHtml(r.snippet || "")}</div>
+      </div>
+      <div class="news-media">
+        <img src="${escapeHtml(r.image || "images/news/logo.png")}" alt="${escapeHtml(r.title)}">
+      </div>
+    `;
+    relatedGrid.appendChild(a);
+  });
+</script>
+</body>
+</html>

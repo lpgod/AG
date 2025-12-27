@@ -1,0 +1,188 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تماس با ما</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+
+<body>
+<div class="page">
+
+
+
+  <header class="header-img">
+    <img src="images/header-full.png" alt="Abrah Gostar Tadbir Header">
+  </header>
+
+  <nav>
+    <ul class="main-menu">
+      <li><a href="index.html">صفحه اصلی</a></li>
+
+      <li class="has-submenu">
+        <a href="javascript:void(0)">درباره ما</a>
+        <ul class="submenu">
+          <li><a href="about-company.html">معرفی شرکت</a></li>
+          <li><a href="about-achievements.html">دستاورد ها</a></li>
+          <li><a href="about-orgchart.html">نمودار سازمانی</a></li>
+          <li><a href="about-board.html">اعضای هیئت مدیره</a></li>
+        </ul>
+      </li>
+
+      <li class="has-submenu">
+        <a href="javascript:void(0)">خدمات</a>
+        <ul class="submenu">
+          <li><a href="services-river.html">مهندسی رودخانه</a></li>
+          <li><a href="services-irrigation.html">شبکه های آبیاری و زهکشی</a></li>
+          <li><a href="services-dam.html">سد سازی</a></li>
+          <li><a href="services-treatment.html">تاسیسات آب و فاضلاب</a></li>
+        </ul>
+      </li>
+
+      <li><a href="projects.html">پروژه‌ها</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a href="news.html">اخبار</a></li>
+      <li><a href="links.html">لینک ها</a></li>
+      <li><a class="active" href="contact.html">تماس با ما</a></li>
+    </ul>
+  </nav>
+
+  <div class="breadcrumb-bar">
+    <span class="current">تماس با ما</span>
+  </div>
+
+
+  <main class="content">
+
+    <section class="grid">
+
+      <!-- FORM -->
+      <div class="card">
+        <h3>ارسال پیام</h3>
+
+        <!-- Replace action with your backend endpoint if you have one -->
+        <form action="#" method="post" id="contactForm" novalidate>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="name">نام <span class="req">*</span></label>
+              <input id="name" name="name" type="text" required />
+            </div>
+            <div class="field">
+              <label for="email">ایمیل</label>
+              <input id="email" name="email" type="email" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">تلفن <span class="req">*</span></label>
+              <input id="phone" name="phone" type="tel" required />
+            </div>
+            <div class="field">
+              <label for="subject">موضوع <span class="req">*</span></label>
+              <input id="subject" name="subject" type="text" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="address">آدرس</label>
+            <input id="address" name="address" type="text" />
+          </div>
+
+          <div class="field" style="margin-top:10px;">
+            <label for="message">متن پیام <span class="req">*</span></label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn primary" type="submit">ارسال</button>
+            <button class="btn" type="reset">پاک کردن</button>
+          </div>
+
+          <div class="note">فیلدهای ستاره‌دار الزامی هستند.</div>
+        </form>
+      </div>
+
+      <!-- INFO -->
+      <div class="card">
+        <h3>اطلاعات تماس</h3>
+
+        <div class="info-list">
+          <div class="info-item">
+            <b>تلفن:</b>
+            <span class="ltr">021-22905507-10</span>
+          </div>
+
+          <div class="info-item">
+            <b>فکس:</b>
+            <span class="ltr">021-22903312</span>
+          </div>
+
+          <div class="info-item">
+            <b>آدرس:</b>
+            <div style="margin-top:6px;">
+              ایران، خیابان دکتر شریعتی، خیابان وحید دستگردی (ظفر)، پلاک 57، واحد 15
+            </div>
+          </div>
+
+          <div class="info-item">
+            <b>ایمیل:</b>
+            <span class="ltr">
+              <a href="mailto:info@abrahgostar.com">info@abrahgostar.com</a>
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- MAP -->
+    <section class="map-card">
+      <div class="map-head">نقشه</div>
+
+      <!-- ✅ Use iframe embed to avoid Google Maps API-key error -->
+      <!-- Replace the query with your exact location if needed -->
+    <iframe
+      class="map-frame"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=35.76533692484695,51.43733343608654&z=16&output=embed">
+    </iframe>
+    </section>
+
+  </main>
+
+  <div class="footer-nav">
+    <ul>
+      <li><a href="index.html">صفحه اصلی</a></li>
+      <li><a href="javascript:void(0)">درباره ما</a></li>
+      <li><a href="javascript:void(0)">خدمات</a></li>
+      <li><a href="projects.html">پروژه‌ها</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a href="news.html">اخبار</a></li>
+      <li><a href="links.html">لینک ها</a></li>
+      <li><a href="contact.html">تماس با ما</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    طراحی وب‌سایت: <a href="#">LP</a>
+  </footer>
+
+</div>
+
+<script>
+  // minimal client-side validation (keeps theme, doesn’t add UI clutter)
+  document.getElementById("contactForm").addEventListener("submit", function(e){
+    const requiredIds = ["name","phone","subject","message"];
+    const missing = requiredIds.filter(id => !document.getElementById(id).value.trim());
+    if(missing.length){
+      e.preventDefault();
+      alert("لطفاً فیلدهای الزامی را کامل کنید.");
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>پروژه‌ها</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+
+<body>
+<div class="page">
+
+
+
+  <!-- header -->
+  <header class="header-img">
+    <img src="images/header-full.png" alt="Abrah Gostar Tadbir Header">
+  </header>
+
+  <!-- nav -->
+  <nav>
+    <ul class="main-menu">
+      <li><a href="index.html">صفحه اصلی</a></li>
+
+      <li class="has-submenu">
+        <a href="javascript:void(0)">درباره ما</a>
+        <ul class="submenu">
+          <li><a href="about-company.html">معرفی شرکت</a></li>
+          <li><a href="about-achievements.html">دستاورد ها</a></li>
+          <li><a href="about-orgchart.html">نمودار سازمانی</a></li>
+          <li><a href="about-board.html">اعضای هیئت مدیره</a></li>
+        </ul>
+      </li>
+
+      <li class="has-submenu">
+        <a href="javascript:void(0)">خدمات</a>
+        <ul class="submenu">
+          <li><a href="services-river.html">مهندسی رودخانه</a></li>
+          <li><a href="services-irrigation.html">شبکه های آبیاری و زهکشی</a></li>
+          <li><a href="services-dam.html">سد سازی</a></li>
+          <li><a href="services-treatment.html">تاسیسات آب و فاضلاب</a></li>
+        </ul>
+      </li>
+
+      <li><a href="projects.html">پروژه‌ها</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a href="news.html">اخبار</a></li>
+      <li><a href="links.html">لینک ها</a></li>
+      <li><a href="contact.html">تماس با ما</a></li>
+    </ul>
+  </nav>
+
+  <div class="breadcrumb-bar">
+    <span class="current">پروژه‌ها</span>
+  </div>
+
+
+  <main class="content">
+    <section class="card">
+
+      <div class="card-head">
+        <div class="head-left">
+          <div class="title">لیست پروژه‌ها</div>
+          <div class="hint">جستجو و فیلتر روی همه بخش‌ها اعمال می‌شود. سرستون جدول ثابت است.</div>
+        </div>
+
+        <div class="controls">
+          <input id="q" class="input" type="search" placeholder="جستجو: نام طرح، کارفرما، مرحله، تاریخ..." />
+          <select id="cat" class="select">
+            <option value="">همه دسته‌ها</option>
+            <option value="ساماندهی رودخانه">ساماندهی رودخانه</option>
+            <option value="نظارت ساماندهی رودخانه">نظارت ساماندهی رودخانه</option>
+            <option value="آب و فاضلاب">آب و فاضلاب</option>
+            <option value="سد سازی">سد سازی</option>
+            <option value="آبیاری و زهکشی">آبیاری و زهکشی</option>
+            <option value="نظارت آبیاری و زهکشی">نظارت آبیاری و زهکشی</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+
+        <!-- 1) ساماندهی رودخانه -->
+        <section class="subsection" data-section="ساماندهی رودخانه">
+          <div class="subsection-head">
+            <h3>مطالعات مرحله اول و دوم طرح‌های ساماندهی رودخانه</h3>
+            <div class="count" data-count-for="sec1"></div>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th class="col-narrow">ردیف</th>
+                <th>نام و مشخصات طرح</th>
+                <th class="col-phase">مرحله</th>
+                <th class="col-mid">کارفرما</th>
+                <th class="col-date">تاریخ شروع و پایان</th>
+              </tr>
+            </thead>
+            <tbody id="sec1">
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">1</td><td>ساماندهی و تعیین حد بستر و حریم رودخانه مند (45 کیلومتر)</td><td class="col-phase">1و2</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-81</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">2</td><td>ساماندهی و تعیین حد بستر و حریم رودخانه آه (30 کیلومتر)</td><td class="col-phase">1</td><td>آب منطقه ای تهران</td><td class="col-date">83-81</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">3</td><td>فوری اضطراری کنترل سیل حوضه آبریز گرگانرود (60کیلومتر)</td><td class="col-phase">1و2</td><td>آب منطقه ای گلستان</td><td class="col-date">83-82</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">4</td><td>ساماندهی رودخانه الند (65کیلومتر)</td><td class="col-phase">1و2</td><td>آب منطقه ای آذربایجان غربی</td><td class="col-date">85-83</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">5</td><td>فوری اضطراری تثبیت بستر رودخانه تالار (30کیلومتر)</td><td class="col-phase">1و2</td><td>آب منطقه ای مازندران</td><td class="col-date">84-83</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">6</td><td>تثبیت رودخانه دالکی در محل كانال سرقنات (10کیلومتر)</td><td class="col-phase">1و2</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-83</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">7</td><td>حفاظت چاههای فلمن در حاشیه رودخانه گاماسیاب (18 کیلومتر)</td><td class="col-phase">1و2</td><td>شركت ساختمانی عمراب</td><td class="col-date">85-84</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">8</td><td>تهیه راهنمای روشهای مهار رسوب (طرح استاندارد آب )</td><td class="col-phase">تحقیقاتی</td><td>شركت مدیریت منابع آب ایران</td><td class="col-date">88-85</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">9</td><td>ساماندهی رودخانه گرمی‌چای(40کیلومتر)</td><td class="col-phase">1</td><td>آب منطقه ای آذربایجان شرقی</td><td class="col-date">88-85</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">10</td><td>تعیین حد بستر و حریم رودخانه‌های دماوند(180 کیلومتر)</td><td class="col-phase">1</td><td>آب منطقه ای تهران</td><td class="col-date">88-85</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">11</td><td>تکمیل و بازنگری پروژه‌های خسارت دیده ناشی از سیل گلستان (18کیلومتر)</td><td class="col-phase">2</td><td>آب منطقه ای گلستان</td><td class="col-date">85-85</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">12</td><td>تعیین حد بستر و حریم رودخانه‌های دوغ، خرمالو و چل‌چای(190کیلومتر )</td><td class="col-phase">1</td><td>آب منطقه ای گلستان</td><td class="col-date">88-86</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">13</td><td>ساماندهی سواحل رودخانه كارون و دز</td><td class="col-phase">1و2</td><td>سازمان آب و برق خوزستان و ساز آب پردازان</td><td class="col-date">89-86</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">14</td><td>تعیین حد بستر و حریم رودخانه بازار(18 کیلومتر)</td><td class="col-phase">1</td><td>آب منطقه ای قزوین</td><td class="col-date">87-87</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">15</td><td>ساماندهی رودخانه‌های دوغ، خرمالو و چل‌چای(190 کیلومتر)</td><td class="col-phase">2</td><td>آب منطقه ای گلستان</td><td class="col-date">87-85</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">16</td><td>ساماندهی رودخانه چل‌چای در محدوده شهر مینودشت (13 کیلومتر)</td><td class="col-phase">2</td><td>آب منطقه ای گلستان</td><td class="col-date">88-88</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">17</td><td>تعیین حد بستر و حریم رودخانه‌های سرکلاته، غاز محله، بالاجاده، میاندره و شموشک(85 کیلومتر)</td><td class="col-phase">1</td><td>آب منطقه ای گلستان</td><td class="col-date">89-88</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">18</td><td>تعیین حد بستر و حریم رودخانه‌های بندرگز ( 55 کیلومتر)</td><td class="col-phase">1</td><td>آب منطقه ای گلستان</td><td class="col-date">89-88</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">19</td><td>ساماندهی و تعیین حد بستر و حریم رودخانه کوهرنگ ـ صمصامی(60 کیلومتر)</td><td class="col-phase">1و2</td><td>آب منطقه ای چهارمحال و بختیاری</td><td class="col-date">90-88</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">20</td><td>ساماندهی رودخانه شاهرود ( 35 كیلومتر )</td><td class="col-phase">2</td><td>آب منطقه ای قزوین</td><td class="col-date">89-89</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">21</td><td>تهیه راهنمای پادسیل سازی (طرح استاندارد آب )</td><td class="col-phase">تحقیقاتی</td><td>شركت مدیریت منابع آب ایران</td><td class="col-date">91-89</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">22</td><td>تعیین حد بستر و حریم و آزاد سازی رودخانه های استان آذربایجان شرقی( 280 كیلومتر )</td><td class="col-phase">1</td><td>آب منطقه ای آذربایجان شرقی</td><td class="col-date">89-88</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">23</td><td>آبخیزداری و ساماندهی رودخانه منج مشرف به نیروگاه سد كارون 4 (17000 هكتار + 30 كیلومتر طول رودخانه)</td><td class="col-phase">1و2</td><td>شركت توسعه منابع آب و نیروی ایران</td><td class="col-date">91-89</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">24</td><td>زیبا سازی و ساماندهی رودخانه كن در شهر تهران(3 كیلومتر)</td><td class="col-phase">1</td><td>شهرداری منطقه 18تهران</td><td class="col-date">89-89</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">25</td><td>زیبا سازی و ساماندهی رودخانه مردق چای در شهر ملكان (5 كیلومتر)</td><td class="col-phase">1و2</td><td>آب منطقه ای آذربایجان شرقی</td><td class="col-date">89-89</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">26</td><td>ساماندهی و تعیین حد بستر و حریم رودخانه زمكان(64 كیلومتر)</td><td class="col-phase">1</td><td>آب منطقه ای كرمانشاه</td><td class="col-date">89-89</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">27</td><td>ساماندهی و تعیین حد بستر و حریم چهار رودخانه استان كردستان (110 كیلومتر)</td><td class="col-phase">1</td><td>آب منطقه ای كردستان</td><td class="col-date">89-89</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">28</td><td>مطالعات مرحله دوم طرح فوری اضطراری ترمیم سیل بند ساحل راست رودخانه مند</td><td class="col-phase">2</td><td>آب منطقه ای بوشهر</td><td class="col-date">91</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">29</td><td>مطالعات تعیین حد بستر و حریم رودخانه اروند و نهر خین (108 كیلومتر)</td><td class="col-phase">1</td><td>سازمان آب و برق خوزستان</td><td class="col-date">91</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">30</td><td>مطالعات تعیین حد بستر و حریم رودخانه های زهره، كوپال، صیدون و مسیلهای آب امیری، آب خروار و كره سیاه (215 كیلومتر)</td><td class="col-phase">1</td><td>سازمان آب و برق خوزستان</td><td class="col-date">91</td></tr>
+              <tr data-cat="ساماندهی رودخانه"><td class="col-narrow">31</td><td>مطالعات تعیین حد بستر و حریم و مرحله دوم ساماندهی رودخانه های شهرستان فارسان - كوهرنگ(28 كیلومتر)</td><td class="col-phase">1</td><td>آب منطقه ­ای چهارمحال و بختیاری</td><td class="col-date">91-90</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- 2) نظارت ساماندهی رودخانه -->
+        <section class="subsection" data-section="نظارت ساماندهی رودخانه">
+          <div class="subsection-head">
+            <h3>نظارت عالیه و کارگاهی عملیات اجرایی طرح‌های ساماندهی رودخانه</h3>
+            <div class="count" data-count-for="sec2"></div>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th class="col-narrow">ردیف</th>
+                <th>نام و مشخصات طرح</th>
+                <th class="col-phase">مرحله</th>
+                <th class="col-mid">کارفرما</th>
+                <th class="col-date">تاریخ شروع و پایان</th>
+              </tr>
+            </thead>
+            <tbody id="sec2">
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">32</td><td>نظارت عالیه و كارگاهی بر عملیات اجرایی فوری اضطراری کنترل سیل حوضه آبریز گرگانرود</td><td class="col-phase">3</td><td>آب منطقه ای گلستان</td><td class="col-date">84-83</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">33</td><td>نظارت عالیه و كارگاهی بر عملیات اجرایی تثبیت رودخانه دالکی در محل كانال سرقنات(10کیلومتر)</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">84-83</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">34</td><td>نظارت عالیه و كارگاهی بر عملیات اجرایی ساماندهی رودخانه مند (45 کیلومتر)</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">86-85</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">35</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی پروژه‌های خسارت دیده ناشی از سیل گلستان (18 کیلومتر)</td><td class="col-phase">3</td><td>آب منطقه ای گلستان</td><td class="col-date">86-86</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">36</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی ساماندهی رودخانه‌های دوغ، خرمالو و چل‌چای (190کیلومتر)</td><td class="col-phase">3</td><td>آب منطقه ای گلستان</td><td class="col-date">88-86</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">37</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی ساماندهی رودخانه‌های کلاله، گنبد، مینودشت، آزادشهر و رامیان(10سایت)</td><td class="col-phase">3</td><td>آب منطقه ای گلستان</td><td class="col-date">88-87</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">38</td><td>نظارت عالیه و كارگاهی برعملیات اجرایی ساماندهی رودخانه ­های داخلی استان آذربایجان شرقی (120كیلومتر)</td><td class="col-phase">3</td><td>آب منطقه ای آذربایجان شرقی</td><td class="col-date">91-89</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">39</td><td>نظارت عالیه و كارگاهی بر عملیات اجرایی طرحهای ساماندهی رودخانه های استان گلستان (4كیلومتر)</td><td class="col-phase">3</td><td>آب منطقه ای گلستان</td><td class="col-date">92-91</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">40</td><td>نظارت عالیه و كارگاهی فوری اضطراری ترمیم سیل بند ساحل راست رودخانه مند (روستای درویشی - كیلومتر 3)</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">91</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">41</td><td>نظارت عالیه و كارگاهی ساماندهی رودخانه كرخه، رودخانه دز و رودخانه بالارود (5 كیلومتر)</td><td class="col-phase">3</td><td>سازمان آب و برق خوزستان</td><td class="col-date">92-91</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">42</td><td>مرحله سوم نظارت بر عملیات اجرایی ساماندهی رودخانه های ایلقناچای، شهرچای، حاجیلرچای، مردق چای و پروژه روپرگذاری رودخانه های استان (6 كیلومتر)</td><td class="col-phase">3</td><td>آب منطقه ای آذربایجان شرقی</td><td class="col-date">91-90</td></tr>
+              <tr data-cat="نظارت ساماندهی رودخانه"><td class="col-narrow">43</td><td>نظارت عالیه و كارگاهی بر اجرای عملیات ساماندهی در رودخانه های الند و قره سو (5/2 كیلومتر)</td><td class="col-phase">3</td><td>آب منطقه ­ای آذربایجان غربی</td><td class="col-date">91-90</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- 3) آب و فاضلاب -->
+        <section class="subsection" data-section="آب و فاضلاب">
+          <div class="subsection-head">
+            <h3>آب و فاضلاب</h3>
+            <div class="count" data-count-for="sec3"></div>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th class="col-narrow">ردیف</th>
+                <th>نام و مشخصات طرح</th>
+                <th class="col-phase">مرحله</th>
+                <th class="col-mid">کارفرما</th>
+                <th class="col-date">تاریخ شروع و پایان</th>
+              </tr>
+            </thead>
+            <tbody id="sec3">
+              <tr data-cat="آب و فاضلاب"><td class="col-narrow">44</td><td>تامین آب فرخشهر</td><td class="col-phase">1</td><td>آب منطقه ای چهارمحال و بختیاری</td><td class="col-date">83-82</td></tr>
+              <tr data-cat="آب و فاضلاب"><td class="col-narrow">45</td><td>انتقال آب نظرآباد کرج</td><td class="col-phase">1</td><td>آب منطقه ای تهران</td><td class="col-date">87-84</td></tr>
+              <tr data-cat="آب و فاضلاب"><td class="col-narrow">46</td><td>انتقال آب چاله ترخان شهرری</td><td class="col-phase">2</td><td>آب منطقه ای تهران</td><td class="col-date">84-84</td></tr>
+              <tr data-cat="آب و فاضلاب"><td class="col-narrow">47</td><td>انتقال آب شرق کردان</td><td class="col-phase">2</td><td>آب منطقه ای تهران</td><td class="col-date">84-84</td></tr>
+              <tr data-cat="آب و فاضلاب"><td class="col-narrow">48</td><td>جمع‌آوری آب‌های سطحی شهرک شمس‌آباد</td><td class="col-phase">1و2</td><td>شهرك های صنعتی تهران</td><td class="col-date">87-87</td></tr>
+              <tr data-cat="آب و فاضلاب"><td class="col-narrow">49</td><td>تامین آب دشت فیروزه</td><td class="col-phase">1</td><td>شركت عمران ایرانیان</td><td class="col-date">88-88</td></tr>
+              <tr data-cat="آب و فاضلاب"><td class="col-narrow">50</td><td>آبرسانی از چاه های كاردنه</td><td class="col-phase">2و3</td><td>آب منطقه ای بوشهر</td><td class="col-date">88-89</td></tr>
+              <tr data-cat="آب و فاضلاب"><td class="col-narrow">51</td><td>ایستگاه پمپاژ و آبرسانی به منطقه میرآقا</td><td class="col-phase">1و2</td><td>جهاد كشاورزی لرستان</td><td class="col-date">89-89</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- 4) سد سازی -->
+        <section class="subsection" data-section="سد سازی">
+          <div class="subsection-head">
+            <h3>سد سازی</h3>
+            <div class="count" data-count-for="sec4"></div>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th class="col-narrow">ردیف</th>
+                <th>نام و مشخصات طرح</th>
+                <th class="col-phase">مرحله</th>
+                <th class="col-mid">کارفرما</th>
+                <th class="col-date">تاریخ شروع و پایان</th>
+              </tr>
+            </thead>
+            <tbody id="sec4">
+              <tr data-cat="سد سازی"><td class="col-narrow">52</td><td>تغذیه مصنوعی گلهر</td><td class="col-phase">1و2</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-83</td></tr>
+              <tr data-cat="سد سازی"><td class="col-narrow">53</td><td>تغذیه مصنوعی سولک</td><td class="col-phase">1و2</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-83</td></tr>
+              <tr data-cat="سد سازی"><td class="col-narrow">54</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی تغذیه مصنوعی گلهر (آبراهه لاور)</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">85-83</td></tr>
+              <tr data-cat="سد سازی"><td class="col-narrow">55</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی تغذیه مصنوعی سولك</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">85-84</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- 5) آبیاری و زهکشی (مطالعات مرحله 1 و 2) -->
+        <section class="subsection" data-section="آبیاری و زهکشی">
+          <div class="subsection-head">
+            <h3>مطالعات مرحله اول و دوم طرحهای آبیاری و زهكشی</h3>
+            <div class="count" data-count-for="sec5"></div>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th class="col-narrow">ردیف</th>
+                <th>نام و مشخصات طرح</th>
+                <th class="col-phase">مرحله</th>
+                <th class="col-mid">کارفرما</th>
+                <th class="col-date">تاریخ شروع و پایان</th>
+              </tr>
+            </thead>
+            <tbody id="sec5">
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">56</td><td>تغذیه مصنوعی جونگ، چاه مبارک و بردخون</td><td class="col-phase">1و2</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-82</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">57</td><td>بندهای انحرافی و کانال انتقال آب روستاهای رازین، حقانیه و زمان‌آباد</td><td class="col-phase">1و2</td><td>آب منطقه ای مركزی</td><td class="col-date">84-82</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">58</td><td>تغذیه مصنوعی چاه‌تلخ و مستحون</td><td class="col-phase">1و2</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-82</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">59</td><td>تغذیه مصنوعی تنگ‌خون و تنگ‌آبریز</td><td class="col-phase">1و2</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-82</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">60</td><td>بیلان آب زیرزمینی منطقه خائیز اهرم</td><td class="col-phase">1</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-82</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">61</td><td>تغذیه مصنوعی هرمیک</td><td class="col-phase">1و2</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-83</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">62</td><td>تغذیه مصنوعی دشت‌های ساوه و خمین</td><td class="col-phase">1</td><td>آب منطقه ای مركزی</td><td class="col-date">86-83</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">63</td><td>تغذیه مصنوعی دشت محلات</td><td class="col-phase">1</td><td>آب منطقه ای مركزی</td><td class="col-date">86-83</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">64</td><td>تغذیه مصنوعی شنبه</td><td class="col-phase">2</td><td>آب منطقه ای بوشهر</td><td class="col-date">84-84</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">65</td><td>تغذیه مصنوعی جونگ ترمیمی</td><td class="col-phase">2</td><td>آب منطقه ای بوشهر</td><td class="col-date">84-84</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">66</td><td>توسعه و بهره برداری منابع آب منطقه چال چنار</td><td class="col-phase">1</td><td>جهاد كشاورزی لرستان</td><td class="col-date">87-85</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">67</td><td>توسعه و بهره برداری منابع آب منطقه خلیل اباد</td><td class="col-phase">1</td><td>جهاد كشاورزی لرستان</td><td class="col-date">87-85</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">68</td><td>بند انحرافی نهرنو (آستانه)</td><td class="col-phase">1و2</td><td>آب منطقه ای مركزی</td><td class="col-date">87-86</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">69</td><td>منابع آب زیرزمینی دشت پلنگ</td><td class="col-phase">1</td><td>آب منطقه ای بوشهر</td><td class="col-date">87-86</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">70</td><td>منابع آب زیرزمینی دشت چاهگاه</td><td class="col-phase">1</td><td>آب منطقه ای بوشهر</td><td class="col-date">87-86</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">71</td><td>پتانسیل یابی كشاورزی و منابع آب كانون احمد فداله دزفول</td><td class="col-phase">1</td><td>جهادكشاورزی خوزستان</td><td class="col-date">88-87</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">72</td><td>نظام بهره برداری و توسعه منابع آب و كشاورزی منطقه چال چنار</td><td class="col-phase">1</td><td>جهاد كشاورزی لرستان</td><td class="col-date">88-87</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">73</td><td>تعادل بخشی بیلان آب زیرزمینی در دشت بوشکان</td><td class="col-phase">1</td><td>آب منطقه ای بوشهر</td><td class="col-date">88-89</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">74</td><td>تغذیه مصنوعی دشت ساوه</td><td class="col-phase">2</td><td>آب منطقه ای مركزی</td><td class="col-date">89-88</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">75</td><td>تهیه منحنی­های هم دما و همباران در سطح استان آذربایجان شرقی</td><td class="col-phase">1</td><td>آب منطقه ای آذربایجان شرقی</td><td class="col-date">90-89</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">76</td><td>مطالعات اجتماعی و مشاركتهای مردمی پروژه كانال انتقال آب حصاربن فیروزكوه</td><td class="col-phase">1</td><td>آب منطقه ای تهران</td><td class="col-date">91</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">77</td><td>مطالعات توسعه منابع آب دره آبداری دیلم</td><td class="col-phase">1</td><td>آب منطقه ای بوشهر</td><td class="col-date">90</td></tr>
+              <tr data-cat="آبیاری و زهکشی"><td class="col-narrow">78</td><td>مطالعات مرحله اول ودوم بند انحرافی زردبند - رودخانه جاجرود</td><td class="col-phase">1و2</td><td>شهرداری منطقه 4 تهران</td><td class="col-date">90</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- 6) نظارت آبیاری و زهکشی -->
+        <section class="subsection" data-section="نظارت آبیاری و زهکشی">
+          <div class="subsection-head">
+            <h3>نظارت عالیه و کارگاهی عملیات اجرایی طرحهای آبیاری و زهكشی</h3>
+            <div class="count" data-count-for="sec6"></div>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th class="col-narrow">ردیف</th>
+                <th>نام و مشخصات طرح</th>
+                <th class="col-phase">مرحله</th>
+                <th class="col-mid">کارفرما</th>
+                <th class="col-date">تاریخ شروع و پایان</th>
+              </tr>
+            </thead>
+            <tbody id="sec6">
+              <tr data-cat="نظارت آبیاری و زهکشی"><td class="col-narrow">79</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی تغذیه مصنوعی بوشکان</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-82</td></tr>
+              <tr data-cat="نظارت آبیاری و زهکشی"><td class="col-narrow">80</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی تغذیه مصنوعی جونگ</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">84-82</td></tr>
+              <tr data-cat="نظارت آبیاری و زهکشی"><td class="col-narrow">81</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی تغذیه مصنوعی چاه مبارک</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">84-83</td></tr>
+              <tr data-cat="نظارت آبیاری و زهکشی"><td class="col-narrow">82</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی تغذیه مصنوعی تنگ‌خون</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">84-83</td></tr>
+              <tr data-cat="نظارت آبیاری و زهکشی"><td class="col-narrow">83</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی تغذیه مصنوعی رئیسی کنگان</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">83-83</td></tr>
+              <tr data-cat="نظارت آبیاری و زهکشی"><td class="col-narrow">84</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی زهكش زیرزمینی دشت کلل</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">84-83</td></tr>
+              <tr data-cat="نظارت آبیاری و زهکشی"><td class="col-narrow">85</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی تغذیه مصنوعی مستحون در منطقه دشتستان</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">84-83</td></tr>
+              <tr data-cat="نظارت آبیاری و زهکشی"><td class="col-narrow">86</td><td>نظارت عالیه و کارگاهی عملیات اجرای بند انحرافی و کانال نمیر سیاهبند</td><td class="col-phase">3</td><td>آب منطقه ای تهران</td><td class="col-date">87-85</td></tr>
+              <tr data-cat="نظارت آبیاری و زهکشی"><td class="col-narrow">87</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی تغذیه مصنوعی شنبه (ترمیمی)</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">86-85</td></tr>
+              <tr data-cat="نظارت آبیاری و زهکشی"><td class="col-narrow">88</td><td>نظارت عالیه و کارگاهی بر عملیات اجرایی تغذیه مصنوعی چاه تلخ</td><td class="col-phase">3</td><td>آب منطقه ای بوشهر</td><td class="col-date">87-86</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+  <div class="footer-nav">
+    <ul>
+      <li><a href="index.html">صفحه اصلی</a></li>
+      <li><a href="javascript:void(0)">درباره ما</a></li>
+      <li><a href="javascript:void(0)">خدمات</a></li>
+      <li><a href="projects.html">پروژه‌ها</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a href="news.html">اخبار</a></li>
+      <li><a href="links.html">لینک ها</a></li>
+      <li><a href="contact.html">تماس با ما</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    طراحی وب‌سایت: <a href="#">LP</a>
+  </footer>
+
+</div>
+
+<script>
+  (function(){
+    const q = document.getElementById('q');
+    const cat = document.getElementById('cat');
+    const allRows = Array.from(document.querySelectorAll('tbody tr'));
+
+    const counts = Array.from(document.querySelectorAll('[data-count-for]'));
+    function updateCounts(){
+      counts.forEach(el => {
+        const id = el.getAttribute('data-count-for');
+        const tbody = document.getElementById(id);
+        if(!tbody) return;
+        const visible = Array.from(tbody.querySelectorAll('tr')).filter(r => r.style.display !== 'none').length;
+        const total = tbody.querySelectorAll('tr').length;
+        el.textContent = `نمایش: ${visible} از ${total}`;
+      });
+    }
+
+    function apply(){
+      const term = (q.value || '').trim().toLowerCase();
+      const c = cat.value;
+
+      allRows.forEach(tr => {
+        const text = tr.innerText.toLowerCase();
+        const rowCat = tr.getAttribute('data-cat') || '';
+        const okText = !term || text.includes(term);
+        const okCat = !c || rowCat === c;
+        tr.style.display = (okText && okCat) ? '' : 'none';
+      });
+
+      // hide whole subsection if empty
+      document.querySelectorAll('.subsection').forEach(sec => {
+        const rows = Array.from(sec.querySelectorAll('tbody tr'));
+        const anyVisible = rows.some(r => r.style.display !== 'none');
+        sec.style.display = anyVisible ? '' : 'none';
+      });
+
+      updateCounts();
+    }
+
+    q.addEventListener('input', apply);
+    cat.addEventListener('change', apply);
+    apply();
+  })();
+</script>
+</body>
+</html>

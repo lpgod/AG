@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>گالری</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+
+<body>
+<div class="page">
+
+
+
+  <header class="header-img">
+    <img src="images/header-full.png" alt="Abrah Gostar Tadbir Header">
+  </header>
+
+  <nav>
+    <ul class="main-menu">
+      <li><a href="index.html">صفحه اصلی</a></li>
+
+      <li class="has-submenu">
+        <a href="javascript:void(0)">درباره ما</a>
+        <ul class="submenu">
+          <li><a href="about-company.html">معرفی شرکت</a></li>
+          <li><a href="about-achievements.html">دستاورد ها</a></li>
+          <li><a href="about-orgchart.html">نمودار سازمانی</a></li>
+          <li><a href="about-board.html">اعضای هیئت مدیره</a></li>
+        </ul>
+      </li>
+
+      <li class="has-submenu">
+        <a href="javascript:void(0)">خدمات</a>
+        <ul class="submenu">
+          <li><a href="services-river.html">مهندسی رودخانه</a></li>
+          <li><a href="services-irrigation.html">شبکه های آبیاری و زهکشی</a></li>
+          <li><a href="services-dam.html">سد سازی</a></li>
+          <li><a href="services-treatment.html">تاسیسات آب و فاضلاب</a></li>
+        </ul>
+      </li>
+
+      <li><a href="projects.html">پروژه‌ها</a></li>
+      <li><a class="active" href="gallery.html">گالری</a></li>
+      <li><a href="news.html">اخبار</a></li>
+      <li><a href="links.html">لینک ها</a></li>
+      <li><a href="contact.html">تماس با ما</a></li>
+    </ul>
+  </nav>
+
+  <div class="breadcrumb-bar">
+        <span class="current">گالری</span>
+  </div>
+
+
+  <main class="content">
+    <section class="gallery-card">
+
+        <div class="gallery-top">
+        <div class="controls">
+            <button class="btn" id="prevBig" type="button">قبلی</button>
+            <button class="btn" id="nextBig" type="button">بعدی</button>
+            <button class="btn" id="toggleAuto" type="button" aria-pressed="false">پخش خودکار: خاموش</button>
+        </div>
+        </div>
+
+      <!-- compact thumbnail strip -->
+      <div class="thumb-strip-wrap" id="stripWrap">
+        <button class="strip-arrow right" type="button" id="stripRight" aria-label="اسکرول به راست">→</button>
+        <button class="strip-arrow left" type="button" id="stripLeft" aria-label="اسکرول به چپ">←</button>
+
+        <div class="thumb-strip" id="thumbStrip" aria-label="تصاویر گالری"></div>
+      </div>
+
+      <!-- big preview below -->
+      <div class="preview" id="previewArea">
+        <div class="preview-frame">
+          <img class="preview-img" id="bigImg" src="" alt="">
+          <div class="preview-caption" id="bigCap"></div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <div class="footer-nav">
+    <ul>
+      <li><a href="index.html">صفحه اصلی</a></li>
+      <li><a href="javascript:void(0)">درباره ما</a></li>
+      <li><a href="javascript:void(0)">خدمات</a></li>
+      <li><a href="projects.html">پروژه‌ها</a></li>
+      <li><a href="gallery.html">گالری</a></li>
+      <li><a href="news.html">اخبار</a></li>
+      <li><a href="links.html">لینک ها</a></li>
+      <li><a href="contact.html">تماس با ما</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    طراحی وب‌سایت: <a href="#">LP</a>
+  </footer>
+
+</div>
+
+<script>
+  // ✅ Replace with your real images + titles (thumb and full can be same file)
+  const items = [
+    { thumb:"images/gallery/thumbs/01.jpg", full:"images/gallery/full/01.jpg", title:"Stone Flood Wall In Bushehr Province (under Contraction)" },
+    { thumb:"images/gallery/thumbs/02.jpg", full:"images/gallery/full/02.jpg", title:"Sill Structure for River Bed Stabilization in Golestan Province 2" },
+    { thumb:"images/gallery/thumbs/03.jpg", full:"images/gallery/full/03.jpg", title:"Sill Structure for River Bed Stabilization in Golestan Province" },
+    { thumb:"images/gallery/thumbs/04.jpg", full:"images/gallery/full/04.jpg", title:"River Bank Protection by Stone Revetment in Golestan Province" },
+    { thumb:"images/gallery/thumbs/05.jpg", full:"images/gallery/full/05.jpg", title:"River Bank Protection by Gabion in Golestan Province" },
+    { thumb:"images/gallery/thumbs/06.jpg", full:"images/gallery/full/06.jpg", title:"Gabion Flood Wall In Bushehr Province (under Contraction)" },
+    { thumb:"images/gallery/thumbs/07.jpg", full:"images/gallery/full/07.jpg", title:"Stone Flood Wall In West Azarbaijan Province (under Contraction)" },
+    { thumb:"images/gallery/thumbs/08.jpg", full:"images/gallery/full/08.jpg", title:"Stone Flood Wall in Golestan Province" },
+    { thumb:"images/gallery/thumbs/09.jpg", full:"images/gallery/full/09.jpg", title:"Stone Flood Wall in Golestan Province (under Contraction)" }
+  ];
+
+  const thumbStrip = document.getElementById("thumbStrip");
+  const bigImg = document.getElementById("bigImg");
+  const bigCap = document.getElementById("bigCap");
+
+  const prevBig = document.getElementById("prevBig");
+  const nextBig = document.getElementById("nextBig");
+  const toggleAuto = document.getElementById("toggleAuto");
+
+  const stripLeft = document.getElementById("stripLeft");
+  const stripRight = document.getElementById("stripRight");
+
+  let current = 0;
+  let autoTimer = null;
+
+  function escapeHtml(str){
+    return String(str)
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#039;");
+  }
+
+  function renderThumbs(){
+    thumbStrip.innerHTML = "";
+    items.forEach((it, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "thumb";
+      btn.innerHTML = `
+        <img src="${it.thumb}" alt="${escapeHtml(it.title || "")}">
+        <div class="cap">${escapeHtml(it.title || "")}</div>
+      `;
+      btn.addEventListener("click", () => select(idx, true));
+      thumbStrip.appendChild(btn);
+    });
+  }
+
+  function setActiveThumb(idx){
+    const thumbs = [...thumbStrip.querySelectorAll(".thumb")];
+    thumbs.forEach((t,i)=> t.classList.toggle("is-active", i===idx));
+  }
+
+  function scrollThumbIntoView(idx){
+    const thumbs = [...thumbStrip.querySelectorAll(".thumb")];
+    const el = thumbs[idx];
+    if (!el) return;
+
+    const stripRect = thumbStrip.getBoundingClientRect();
+    const elRect = el.getBoundingClientRect();
+
+    // if partially outside, scroll it into view smoothly
+    if (elRect.left < stripRect.left || elRect.right > stripRect.right){
+      el.scrollIntoView({ behavior:"smooth", inline:"center", block:"nearest" });
+    }
+  }
+
+  // ✅ smooth in-page swap
+  function swapBigImage(it){
+    bigImg.classList.add("is-swapping");
+
+    // Wait a tiny bit so fade-out is visible
+    setTimeout(() => {
+      bigImg.src = it.full;
+      bigImg.alt = it.title || "";
+      bigCap.textContent = it.title || "";
+
+      // fade-in
+      requestAnimationFrame(() => {
+        bigImg.classList.remove("is-swapping");
+      });
+    }, 140);
+  }
+
+  function select(idx, fromClick=false){
+    current = idx;
+    const it = items[current];
+    setActiveThumb(current);
+    scrollThumbIntoView(current);
+    swapBigImage(it);
+
+    // If user clicked manually, you can optionally stop autoplay:
+    // if(fromClick) stopAuto();
+  }
+
+  function next(){
+    select((current + 1) % items.length);
+  }
+  function prev(){
+    select((current - 1 + items.length) % items.length);
+  }
+
+  function startAuto(){
+    if (autoTimer) return;
+    autoTimer = setInterval(next, 3500);
+    toggleAuto.textContent = "پخش خودکار: روشن";
+    toggleAuto.setAttribute("aria-pressed", "true");
+  }
+  function stopAuto(){
+    if (!autoTimer) return;
+    clearInterval(autoTimer);
+    autoTimer = null;
+    toggleAuto.textContent = "پخش خودکار: خاموش";
+    toggleAuto.setAttribute("aria-pressed", "false");
+  }
+  function toggleAutoplay(){
+    autoTimer ? stopAuto() : startAuto();
+  }
+
+  // Pause auto when hovering over gallery (nice but minimal)
+  const galleryCard = document.querySelector(".gallery-card");
+  galleryCard.addEventListener("mouseenter", () => { if(autoTimer) stopAuto(); });
+  // If you want resume on leave, uncomment:
+  // galleryCard.addEventListener("mouseleave", () => { if(toggleAuto.getAttribute("aria-pressed")==="true") startAuto(); });
+
+  // Strip arrows
+  stripLeft.addEventListener("click", () => {
+    thumbStrip.scrollBy({ left: -360, behavior: "smooth" });
+  });
+  stripRight.addEventListener("click", () => {
+    thumbStrip.scrollBy({ left: 360, behavior: "smooth" });
+  });
+
+  // Big buttons
+  nextBig.addEventListener("click", next);
+  prevBig.addEventListener("click", prev);
+  toggleAuto.addEventListener("click", toggleAutoplay);
+
+  // Keyboard (optional, minimal)
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") prev(); // RTL-friendly
+    if (e.key === "ArrowLeft") next();
+  });
+
+  // init
+  renderThumbs();
+  // default selection
+  select(0);
+</script>
+</body>
+</html>
